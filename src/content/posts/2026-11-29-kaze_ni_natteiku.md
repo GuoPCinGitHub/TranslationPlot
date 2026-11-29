@@ -1,6 +1,6 @@
 ---
 title: 《風になっていく（幻化成风）》歌词翻译
-published: 2026-11-26
+published: 2026-11-29
 description: 多媒体企划《IDOLY PRIDE》曲目
 image: ./covers/question.png
 tags: ["IDOLY PRIDE", "宫泽小春演唱", "koshi作词", "eba作曲"]
