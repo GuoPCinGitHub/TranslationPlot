@@ -6,7 +6,6 @@ image: ./covers/saiai_yo_kimi_ni_todoke.png
 tags:
   [
     "IDOLY PRIDE",
-    "角色歌",
     "月光风暴演唱",
     "橘美来演唱",
     "夏目心菜演唱",

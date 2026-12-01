@@ -6,7 +6,6 @@ image: ./covers/darkness_sympathizer.png
 tags:
   [
     "IDOLY PRIDE",
-    "角色歌",
     "LizNoir演唱",
     "户松遥演唱",
     "高垣彩阳演唱",
