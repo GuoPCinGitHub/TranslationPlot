@@ -2,7 +2,7 @@
 title: 《チョコラブキッス（巧克力恋爱之吻）》歌词翻译
 published: 2026-12-08
 description: 多媒体企划《IDOLY PRIDE》曲目
-image: ./covers/choci_love_kiss.png
+image: ./covers/choco_love_kiss.png
 tags:
   [
     "IDOLY PRIDE",
