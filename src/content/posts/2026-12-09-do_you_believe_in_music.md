@@ -2,7 +2,7 @@
 title: 《Do you believe in music?》歌词翻译
 published: 2026-12-09
 description: 多媒体企划《IDOLY PRIDE》曲目
-image: ./covers/do_you_believe_music.png
+image: ./covers/do_you_believe_in_music.png
 tags:
   [
     "IDOLY PRIDE",
