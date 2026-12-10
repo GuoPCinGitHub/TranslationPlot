@@ -52,7 +52,7 @@
 		"@expressive-code/plugin-line-numbers": "^0.44.4",
 		"@fancyapps/ui": "^6.1.15",
 		"@fontsource-variable/jetbrains-mono": "^5.3.0",
-		"@fontsource/baloo-2": "^5.3.0",
+		"@fontsource/baloo-2": "^5.3.1",
 		"@fontsource/line-seed-jp": "^5.3.2",
 		"@fontsource/outfit": "^5.3.0",
 		"@iconify-json/fa7-brands": "^1.2.4",
