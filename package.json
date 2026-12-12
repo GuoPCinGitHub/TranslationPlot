@@ -51,14 +51,14 @@
 		"@expressive-code/plugin-collapsible-sections": "^0.44.4",
 		"@expressive-code/plugin-line-numbers": "^0.44.4",
 		"@fancyapps/ui": "^6.1.15",
-		"@fontsource-variable/jetbrains-mono": "^5.3.0",
+		"@fontsource-variable/jetbrains-mono": "^5.3.1",
 		"@fontsource/baloo-2": "^5.3.1",
-		"@fontsource/line-seed-jp": "^5.3.2",
-		"@fontsource/outfit": "^5.3.0",
+		"@fontsource/line-seed-jp": "^5.3.3",
+		"@fontsource/outfit": "^5.3.1",
 		"@iconify-json/fa7-brands": "^1.2.4",
 		"@iconify-json/fa7-solid": "^1.2.5",
 		"@iconify-json/material-symbols": "^1.2.102",
-		"@iconify-json/simple-icons": "^1.2.105",
+		"@iconify-json/simple-icons": "^1.2.106",
 		"@iconify/svelte": "^5.2.5",
 		"@material/material-color-utilities": "^0.4.0",
 		"@panzoom/panzoom": "4.6.2",
@@ -116,7 +116,7 @@
 		"esbuild": "^0.28.2",
 		"jsonc-parser": "^3.3.1",
 		"svelte-check": "4.7.9",
-		"vite": "^8.4.1"
+		"vite": "^8.4.2"
 	},
 	"engines": {
 		"node": ">=26.13.0"
