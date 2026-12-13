@@ -90,10 +90,10 @@ export function sanitizeDescription(
 	const cleaned = rawDesc
 		.replace(/<[^>]*>/g, "") // 剥除 HTML 标签
 		.replace(/&nbsp;/g, " ")
-		.replace(/&amp;/g, "&")
 		.replace(/&lt;/g, "<")
 		.replace(/&gt;/g, ">")
 		.replace(/&quot;/g, '"')
+		.replace(/&amp;/g, "&")
 		.replace(/[\r\n\t]+/g, " ")
 		.trim();
 
