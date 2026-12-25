@@ -43,7 +43,7 @@
 	"dependencies": {
 		"@astrojs/check": "0.9.12",
 		"@astrojs/markdown-remark": "7.4.0",
-		"@astrojs/mdx": "8.2.0",
+		"@astrojs/mdx": "8.2.1",
 		"@astrojs/rss": "^4.0.20",
 		"@astrojs/sitemap": "^3.7.8",
 		"@astrojs/svelte": "9.1.7",
@@ -65,7 +65,7 @@
 		"@swup/astro": "^1.8.0",
 		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.3.4",
-		"astro": "7.5.2",
+		"astro": "7.5.3",
 		"astro-expressive-code": "^0.44.4",
 		"hast-util-from-html": "2.1.0",
 		"hastscript": "^9.0.3",
@@ -115,8 +115,8 @@
 		"@types/sanitize-html": "^2.16.2",
 		"esbuild": "^0.28.2",
 		"jsonc-parser": "^3.3.1",
-		"svelte-check": "4.8.1",
-		"vite": "^8.4.4"
+		"svelte-check": "4.8.2",
+		"vite": "^8.4.5"
 	},
 	"engines": {
 		"node": ">=26.13.0"
