@@ -46,12 +46,12 @@ importers:
       '@fontsource-variable/jetbrains-mono':
         specifier: ^5.3.1
         version: 5.3.1
+      '@fontsource-variable/m-plus-2':
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/baloo-2':
         specifier: ^5.3.1
         version: 5.3.1
-      '@fontsource/line-seed-jp':
-        specifier: ^5.3.3
-        version: 5.3.3
       '@fontsource/outfit':
         specifier: ^5.3.1
         version: 5.3.1
@@ -1366,11 +1366,11 @@ packages:
   '@fontsource-variable/jetbrains-mono@5.3.1':
     resolution: {integrity: sha512-vMT6GZLekHGSS+WxmiIcIiA7rStudDPKVMNezDVonS/8cVB12vyF0bhGAHWWBJuTq4c8VYf36/N+eMLhlPsQBg==}
 
+  '@fontsource-variable/m-plus-2@6.0.0':
+    resolution: {integrity: sha512-B1R9mAGpfIySIQzAwse1IGBIflwZd8KhCVRVUZA8kJkyarrq/A5kF7Y9PaijmMYV9XrhMt+oLcqiZERQSbDTeA==}
+
   '@fontsource/baloo-2@5.3.1':
     resolution: {integrity: sha512-2rhPp7Ael9UFdXDTN5jTXfc4EiLUSzR6XsTBlE4o5n500mzcgb+BOVN9O7w7cx4I9mPg3+K3eVYbCEJJoQZRLA==}
-
-  '@fontsource/line-seed-jp@5.3.3':
-    resolution: {integrity: sha512-OivTLcqGk27Pmr51bG1mKn+Iig/SzjgJKTaH3yV7QbG29VKIwq0wFNdOGEOOuJAWH1DajwHmgcG5kOWrwlXZ6g==}
 
   '@fontsource/outfit@5.3.1':
     resolution: {integrity: sha512-lawNhYEgHNDe6Bm99TPkCOa/rzVN19NAbU5NlM4wo04xpNBI1tguR2kdlRR0v8AldQbgBPyZN5Z9DequdfbVxA==}
@@ -7812,9 +7812,9 @@ snapshots:
 
   '@fontsource-variable/jetbrains-mono@5.3.1': {}
 
-  '@fontsource/baloo-2@5.3.1': {}
+  '@fontsource-variable/m-plus-2@6.0.0': {}
 
-  '@fontsource/line-seed-jp@5.3.3': {}
+  '@fontsource/baloo-2@5.3.1': {}
 
   '@fontsource/outfit@5.3.1': {}
 
