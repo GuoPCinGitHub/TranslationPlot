@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { parse } from "yaml";
+import { parse, parseAllDocuments } from "yaml";
 
 const ROOT = new URL("../", import.meta.url);
 const packageManifest = JSON.parse(
@@ -10,7 +10,10 @@ const packageManifest = JSON.parse(
 const workspace = parse(
 	readFileSync(new URL("pnpm-workspace.yaml", ROOT), "utf8"),
 );
-const lockfile = parse(readFileSync(new URL("pnpm-lock.yaml", ROOT), "utf8"));
+// pnpm 12 prepends a packageManagerDependencies document; the project lockfile is last.
+const lockfile = parseAllDocuments(
+	readFileSync(new URL("pnpm-lock.yaml", ROOT), "utf8"),
+).at(-1).toJS();
 
 test("security override pins affected postcss-selector-parser v6 without downgrading v7", () => {
 	assert.equal(workspace.overrides["postcss-selector-parser@6"], "6.1.5");
