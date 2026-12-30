@@ -71,7 +71,7 @@
 		"hastscript": "^9.0.3",
 		"katex": "0.18.10",
 		"lxgw-wenkai-screen-webfont": "^1.7.0",
-		"markdown-it": "^15.2.1",
+		"markdown-it": "^15.2.2",
 		"mdast-util-to-string": "^4.0.0",
 		"mermaid": "^12.4.1",
 		"oddmisc": "^1.2.11",

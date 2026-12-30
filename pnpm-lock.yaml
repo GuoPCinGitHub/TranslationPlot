@@ -281,8 +281,8 @@ importers:
         specifier: ^1.7.0
         version: 1.7.0
       markdown-it:
-        specifier: ^15.2.1
-        version: 15.2.1
+        specifier: ^15.2.2
+        version: 15.2.2
       mdast-util-to-string:
         specifier: ^4.0.0
         version: 4.0.0
@@ -4558,8 +4558,8 @@ packages:
     resolution: {integrity: sha512-o5vL7aDWatOTX8LzaS1WMoaoxIiLRQJuIKKe2wAw6IeULDHaqbiqiggmx+pKvZDb1Sj+pE46Sn1T7lCqfFtg1Q==}
     engines: {node: '>=16'}
 
-  markdown-it@15.2.1:
-    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
+  markdown-it@15.2.2:
+    resolution: {integrity: sha512-pGN/uzpFJntXypDJ9SCeQaeDqppePXLyoXEjLWG1d0M5HEkMWCXyAG41SDoWZN80alIzb7HnbURo4ixRWiV32A==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -8629,7 +8629,7 @@ snapshots:
       '@swup/fragment-plugin': 1.3.1(swup@4.10.0)
       '@swup/head-plugin': 2.3.1(swup@4.10.0)
       '@swup/overlay-theme': 2.0.2(swup@4.10.0)
-      '@swup/parallel-plugin': 0.4.0(rolldown@1.5.1)(supports-color@7.2.0)(swup@4.10.0)
+      '@swup/parallel-plugin': 0.4.0(rolldown@1.6.0)(supports-color@7.2.0)(swup@4.10.0)
       '@swup/preload-plugin': 3.2.12(swup@4.10.0)
       '@swup/progress-plugin': 3.2.0(swup@4.10.0)
       '@swup/route-name-plugin': 4.1.0(rolldown@1.6.0)(supports-color@7.2.0)(swup@4.10.0)
@@ -8681,25 +8681,9 @@ snapshots:
       '@swup/theme': 2.1.0(swup@4.10.0)
       swup: 4.10.0
 
-  '@swup/parallel-plugin@0.4.0(rolldown@1.5.1)(supports-color@7.2.0)(swup@4.10.0)':
+  '@swup/parallel-plugin@0.4.0(rolldown@1.6.0)(supports-color@7.2.0)(swup@4.10.0)':
     dependencies:
-      '@swup/plugin': 3.0.1(rolldown@1.5.1)(supports-color@7.2.0)
-      swup: 4.10.0
-    transitivePeerDependencies:
-      - '@types/babel__core'
-      - rolldown
-      - supports-color
-      - ts-node
-
-  '@swup/plugin@3.0.1(rolldown@1.5.1)(supports-color@7.2.0)':
-    dependencies:
-      '@swup/browserslist-config': 1.0.1
-      '@swup/prettier-config': 1.1.0
-      chalk: 5.6.2
-      microbundle: 0.15.1(rolldown@1.5.1)(supports-color@7.2.0)
-      prettier: 2.8.8
-      shelljs: 0.8.5
-      shelljs-live: 0.0.5(shelljs@0.8.5)
+      '@swup/plugin': 3.0.1(rolldown@1.6.0)(supports-color@7.2.0)
       swup: 4.10.0
     transitivePeerDependencies:
       - '@types/babel__core'
@@ -11374,7 +11358,7 @@ snapshots:
 
   markdown-extensions@2.0.0: {}
 
-  markdown-it@15.2.1:
+  markdown-it@15.2.2:
     dependencies:
       argparse: 3.0.4
       entities: 8.1.0
@@ -11637,56 +11621,6 @@ snapshots:
       ts-dedent: 2.3.0
 
   methods@1.1.2: {}
-
-  microbundle@0.15.1(rolldown@1.5.1)(supports-color@7.2.0):
-    dependencies:
-      '@babel/core': 7.29.13(supports-color@7.2.0)
-      '@babel/plugin-proposal-class-properties': 7.12.1(@babel/core@7.29.13(supports-color@7.2.0))(supports-color@7.2.0)
-      '@babel/plugin-syntax-import-meta': 7.10.4(@babel/core@7.29.13(supports-color@7.2.0))
-      '@babel/plugin-syntax-jsx': 7.29.7(@babel/core@7.29.13(supports-color@7.2.0))
-      '@babel/plugin-transform-flow-strip-types': 7.29.7(@babel/core@7.29.13(supports-color@7.2.0))
-      '@babel/plugin-transform-react-jsx': 7.29.7(@babel/core@7.29.13(supports-color@7.2.0))(supports-color@7.2.0)
-      '@babel/plugin-transform-regenerator': 7.29.8(@babel/core@7.29.13(supports-color@7.2.0))
-      '@babel/preset-env': 7.29.14(@babel/core@7.29.13(supports-color@7.2.0))(supports-color@7.2.0)
-      '@babel/preset-flow': 7.29.7(@babel/core@7.29.13(supports-color@7.2.0))
-      '@babel/preset-react': 7.29.7(@babel/core@7.29.13(supports-color@7.2.0))(supports-color@7.2.0)
-      '@rollup/plugin-alias': 3.1.9(rollup@2.80.0)
-      '@rollup/plugin-babel': 5.3.1(@babel/core@7.29.13(supports-color@7.2.0))(rollup@2.80.0)(supports-color@7.2.0)
-      '@rollup/plugin-commonjs': 17.1.0(rollup@2.80.0)
-      '@rollup/plugin-json': 4.1.0(rollup@2.80.0)
-      '@rollup/plugin-node-resolve': 11.2.1(rollup@2.80.0)
-      '@surma/rollup-plugin-off-main-thread': 2.2.3
-      asyncro: 3.0.0
-      autoprefixer: 10.6.2(postcss@8.5.32)
-      babel-plugin-macros: 3.1.0
-      babel-plugin-transform-async-to-promises: 0.8.18
-      babel-plugin-transform-replace-expressions: 0.2.0(@babel/core@7.29.13(supports-color@7.2.0))
-      brotli-size: 4.0.0
-      builtin-modules: 3.3.0
-      camelcase: 6.3.0
-      escape-string-regexp: 4.0.0
-      filesize: 6.4.0
-      gzip-size: 6.0.0
-      kleur: 4.1.5
-      lodash.merge: 4.6.2
-      postcss: 8.5.32
-      pretty-bytes: 5.6.0
-      rollup: 2.80.0
-      rollup-plugin-bundle-size: 1.0.3
-      rollup-plugin-postcss: 4.0.2(postcss@8.5.32)
-      rollup-plugin-terser: 7.0.2(rollup@2.80.0)
-      rollup-plugin-typescript2: 0.32.1(rollup@2.80.0)(typescript@4.9.5)
-      rollup-plugin-visualizer: 5.14.0(rolldown@1.5.1)(rollup@2.80.0)
-      sade: 1.8.1
-      terser: 5.51.4
-      tiny-glob: 0.2.9
-      tslib: 2.9.1
-      typescript: 4.9.5
-    transitivePeerDependencies:
-      - '@types/babel__core'
-      - rolldown
-      - supports-color
-      - ts-node
 
   microbundle@0.15.1(rolldown@1.6.0)(supports-color@7.2.0):
     dependencies:
@@ -13024,16 +12958,6 @@ snapshots:
       rollup: 2.80.0
       tslib: 2.9.1
       typescript: 4.9.5
-
-  rollup-plugin-visualizer@5.14.0(rolldown@1.5.1)(rollup@2.80.0):
-    dependencies:
-      open: 8.4.2
-      picomatch: 4.0.7
-      source-map: 0.7.6
-      yargs: 17.7.3
-    optionalDependencies:
-      rolldown: 1.5.1
-      rollup: 2.80.0
 
   rollup-plugin-visualizer@5.14.0(rolldown@1.6.0)(rollup@2.80.0):
     dependencies:
