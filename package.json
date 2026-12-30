@@ -1,5 +1,5 @@
 {
-	"name": "TranslationPlot",
+	"name": "translation-plot",
 	"type": "module",
 	"version": "2.0.0",
 	"scripts": {
@@ -121,5 +121,5 @@
 	"engines": {
 		"node": ">=26.13.0"
 	},
-	"packageManager": "pnpm@11.28.2"
+	"packageManager": "pnpm@12.31.0"
 }
