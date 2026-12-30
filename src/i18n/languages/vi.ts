@@ -356,6 +356,8 @@ export const vi: Translation = {
 		"Thêm URL nguồn cấp ở trên vào trình đọc RSS/Atom yêu thích của bạn (như NetNewsWire, Feedly, Inoreader, Follow) để nhận thông báo bài viết mới.",
 	[Key.feedOpenXml]: "Xem XML gốc",
 	[Key.feedRecentPosts]: "Bài viết mới nhất trong nguồn cấp",
+	[Key.feedCrossPlatform]: "Đa nền tảng / Web",
+	[Key.feedDesktopMobile]: "Ứng dụng máy tính / di động",
 	[Key.menu]: "Menu",
 	[Key.mainNavigation]: "Điều hướng chính",
 	[Key.navigationDrawer]: "Ngăn điều hướng",

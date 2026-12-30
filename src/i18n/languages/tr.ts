@@ -357,6 +357,8 @@ export const tr: Translation = {
 		"Yeni yazı bildirimleri almak için yukarıdaki bağlantıyı dilediğiniz RSS/Atom okuyucusuna (NetNewsWire, Feedly, Inoreader, Follow vb.) ekleyin.",
 	[Key.feedOpenXml]: "Ham XML'i Görüntüle",
 	[Key.feedRecentPosts]: "Akıştaki Son Yazılar",
+	[Key.feedCrossPlatform]: "Çapraz Platform / Web",
+	[Key.feedDesktopMobile]: "Masaüstü / Mobil Uygulamalar",
 	[Key.menu]: "Menü",
 	[Key.mainNavigation]: "Ana gezinme",
 	[Key.navigationDrawer]: "Gezinme çekmecesi",

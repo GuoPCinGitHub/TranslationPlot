@@ -354,6 +354,8 @@ export const en: Translation = {
 		"Add this feed URL to your favorite RSS/Atom reader (e.g. NetNewsWire, Feedly, Inoreader, Follow) to get instant updates.",
 	[Key.feedOpenXml]: "View Raw XML",
 	[Key.feedRecentPosts]: "Recent Posts in Feed",
+	[Key.feedCrossPlatform]: "Cross-Platform / Web",
+	[Key.feedDesktopMobile]: "Desktop / Mobile Apps",
 	[Key.menu]: "Menu",
 	[Key.mainNavigation]: "Main navigation",
 	[Key.navigationDrawer]: "Navigation drawer",

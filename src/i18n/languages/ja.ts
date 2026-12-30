@@ -350,9 +350,11 @@ export const ja: Translation = {
 	[Key.feedLink]: "購読 URL",
 	[Key.feedHowToUse]: "購読方法",
 	[Key.feedHowToUseDesc]:
-		"上記の購読 URL をお好みの RSS/Atom リーダー（NetNewsWire、Feedly、Inoreader、Follow など）に登録すると、最新記事が通知されます。",
+		"下記の購読 URL をお好みの RSS/Atom リーダー（NetNewsWire、Feedly、Inoreader、Follow など）に登録すると、最新記事が通知されます。",
 	[Key.feedOpenXml]: "XML を直接表示",
 	[Key.feedRecentPosts]: "最新の配信記事",
+	[Key.feedCrossPlatform]: "クロスプラットフォーム / Web",
+	[Key.feedDesktopMobile]: "デスクトップ / モバイルアプリ",
 	[Key.menu]: "メニュー",
 	[Key.mainNavigation]: "メインナビゲーション",
 	[Key.navigationDrawer]: "ナビゲーションドロワー",

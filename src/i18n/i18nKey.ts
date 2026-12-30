@@ -343,6 +343,8 @@ enum I18nKey {
 	feedHowToUseDesc = "feedHowToUseDesc",
 	feedOpenXml = "feedOpenXml",
 	feedRecentPosts = "feedRecentPosts",
+	feedCrossPlatform = "feedCrossPlatform",
+	feedDesktopMobile = "feedDesktopMobile",
 	menu = "menu",
 	mainNavigation = "mainNavigation",
 	navigationDrawer = "navigationDrawer",

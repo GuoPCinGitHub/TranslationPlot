@@ -339,9 +339,11 @@ export const zh_TW: Translation = {
 	[Key.feedLink]: "訂閱網址",
 	[Key.feedHowToUse]: "如何訂閱",
 	[Key.feedHowToUseDesc]:
-		"將上方訂閱網址新增至任意 RSS/Atom 閱讀器（如 NetNewsWire、Feedly、Inoreader、Follow 等），即可即時接收新文章推送。",
+		"將下方訂閱網址新增至任意 RSS/Atom 閱讀器（如 NetNewsWire、Feedly、Inoreader、Follow 等），即可即時接收新文章推送。",
 	[Key.feedOpenXml]: "檢視原始 XML",
 	[Key.feedRecentPosts]: "最新推送文章",
+	[Key.feedCrossPlatform]: "跨平台 / 網頁",
+	[Key.feedDesktopMobile]: "桌面 / 行動應用程式",
 	[Key.menu]: "選單",
 	[Key.mainNavigation]: "主導覽",
 	[Key.navigationDrawer]: "導覽抽屜",

@@ -341,6 +341,8 @@ export const th: Translation = {
 		"เพิ่ม URL ฟีดด้านบนลงในโปรแกรมอ่าน RSS/Atom (เช่น NetNewsWire, Feedly, Inoreader, Follow) เพื่อรับการแจ้งเตือนบทความใหม่",
 	[Key.feedOpenXml]: "ดู XML ต้นฉบับ",
 	[Key.feedRecentPosts]: "บทความล่าสุดในฟีด",
+	[Key.feedCrossPlatform]: "ข้ามแพลตฟอร์ม / เว็บ",
+	[Key.feedDesktopMobile]: "แอปเดสก์ท็อป / มือถือ",
 	[Key.menu]: "เมนู",
 	[Key.mainNavigation]: "การนำทางหลัก",
 	[Key.navigationDrawer]: "แผงนำทาง",

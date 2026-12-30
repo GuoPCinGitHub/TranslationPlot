@@ -359,6 +359,8 @@ export const id: Translation = {
 		"Tambahkan URL umpan di atas ke pembaca RSS/Atom favorit Anda (seperti NetNewsWire, Feedly, Inoreader, Follow) untuk menerima pembaruan.",
 	[Key.feedOpenXml]: "Lihat XML Asli",
 	[Key.feedRecentPosts]: "Artikel Terbaru di Umpan",
+	[Key.feedCrossPlatform]: "Lintas Platform / Web",
+	[Key.feedDesktopMobile]: "Aplikasi Desktop / Seluler",
 	[Key.menu]: "Menu",
 	[Key.mainNavigation]: "Navigasi utama",
 	[Key.navigationDrawer]: "Laci navigasi",

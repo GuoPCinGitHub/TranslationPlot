@@ -350,9 +350,11 @@ export const ko: Translation = {
 	[Key.feedLink]: "구독 주소",
 	[Key.feedHowToUse]: "구독 방법",
 	[Key.feedHowToUseDesc]:
-		"위 주소를 선호하는 RSS/Atom 리더기(NetNewsWire, Feedly, Inoreader, Follow 등)에 등록하여 새 글 알림을 받아보세요.",
+		"아래 주소를 선호하는 RSS/Atom 리더기(NetNewsWire, Feedly, Inoreader, Follow 등)에 등록하여 새 글 알림을 받아보세요.",
 	[Key.feedOpenXml]: "원본 XML 보기",
 	[Key.feedRecentPosts]: "피드 최신 글",
+	[Key.feedCrossPlatform]: "크로스 플랫폼 / 웹",
+	[Key.feedDesktopMobile]: "데스크톱 / 모바일 앱",
 	[Key.menu]: "메뉴",
 	[Key.mainNavigation]: "기본 탐색",
 	[Key.navigationDrawer]: "탐색 서랍",
